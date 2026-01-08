@@ -1,0 +1,7 @@
+{
+  "name": "Evolution CRM Lite",
+  "description": "A minimalist CRM to manage WhatsApp leads and chat in real-time using Evolution API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
